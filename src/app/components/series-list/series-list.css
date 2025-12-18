@@ -1,0 +1,60 @@
+/* GRID */
+.series-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 24px;
+  padding: 30px;
+}
+
+/* CARD */
+.series-card {
+  background: #1e3a5f;
+  border-radius: 14px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.series-card:hover {
+  transform: scale(1.05);
+  transition: 0.2s ease;
+  filter:
+    drop-shadow(0 0 6px rgba(255, 214, 102, 0.9))
+    drop-shadow(0 0 12px rgba(103, 141, 198, 0.7));
+}
+
+/* POSTER CONTAINER */
+.series-poster-wrapper {
+  width: 100%;
+  height: 330px;
+  overflow: hidden;
+  background: #0f1f33;
+}
+
+/* POSTER IMAGE */
+.series-poster-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* TITLE */
+.series-info {
+  padding: 14px;
+  text-align: center;
+}
+
+.series-info h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0;
+  line-height: 1.3;
+
+  /* prevent ugly overflow */
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}

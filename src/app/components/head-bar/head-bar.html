@@ -1,0 +1,35 @@
+<header class="head-container">
+  <img
+    src="assets/logo.png"
+    alt="CineHub"
+    class="logo"
+    routerLink="/"
+  />
+  <nav class="nav-links">
+    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+      Home
+    </a>
+
+    <a routerLink="/trending" routerLinkActive="active">
+      Trending
+    </a>
+    <a routerLink="/series" routerLinkActive="active">
+  Series
+</a>
+
+    <div class="nav-item">
+      <a class="nav-link" routerLinkActive="active">Categories</a>
+
+      <div class="dropdown-menu">
+        <a routerLink="/categories/28">Action</a>
+        <a routerLink="/categories/35">Comedy</a>
+        <a routerLink="/categories/18">Drama</a>
+        <a routerLink="/categories/27">Horror</a>
+      </div>
+    </div>
+  </nav>
+<button routerLink="/wishlist">
+  ❤ Wish List #{{ wishCount }}
+</button>
+
+</header>

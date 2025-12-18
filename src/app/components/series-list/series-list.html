@@ -1,0 +1,18 @@
+<div class="series-grid">
+  <div
+    class="series-card"
+    *ngFor="let tv of series"
+    [routerLink]="['/series', tv.id]"
+  >
+    <div class="series-poster-wrapper">
+      <img
+        [src]="'https://image.tmdb.org/t/p/w500/' + tv.poster_path"
+        [alt]="tv.name"
+      />
+    </div>
+
+    <div class="series-info">
+      <h3>{{ tv.name }}</h3>
+    </div>
+  </div>
+</div>

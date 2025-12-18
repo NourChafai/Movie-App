@@ -1,0 +1,109 @@
+:host {
+    display: block;
+    width: 100%;
+}
+
+/* ===== SAME DESIGN AS MOVIE CARD ===== */
+
+.series-container {
+    display: flex;
+    gap: 40px;
+    padding: 40px;
+    width: 100%;
+    min-height: calc(100vh - 160px);
+    background: linear-gradient(
+        135deg,
+        #162D4A,
+        #1E3A5F,
+        #274B74
+    );
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #EAF2FB;
+    box-sizing: border-box;
+}
+
+/* prevent flex overflow */
+.series-container > div {
+    max-width: 100%;
+}
+
+.series-container img {
+    height: 340px;
+    max-width: 100%;
+    border-radius: 18px;
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
+    transition: transform 0.3s ease;
+}
+
+.series-container img:hover {
+    transform: scale(1.04);
+}
+
+.series-container h1 {
+    font-size: 32px;
+    margin-bottom: 14px;
+    color: #FFFFFF;
+}
+
+.series-container span {
+    color: #9FC5E8;
+    font-weight: 600;
+    display: inline-block;
+    width: 180px;
+    margin-bottom: 6px;
+}
+
+.series-container p {
+    line-height: 1.65;
+    margin-top: 10px;
+    max-width: 900px;
+    color: #EAF2FB;
+}
+
+.series-container button {
+    background: linear-gradient(135deg, #3B82F6, #2563EB);
+    color: #FFFFFF;
+    border-radius: 22px;
+    padding: 8px 22px;
+    cursor: pointer;
+    border: none;
+    font-weight: 600;
+    margin: 14px 0 24px 0;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.series-container button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px rgba(59, 130, 246, 0.45);
+}
+
+.series-container button:disabled {
+    background: #64748B;
+    color: #CBD5E1;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+.series-container h3 {
+    margin-top: 26px;
+    margin-bottom: 10px;
+    color: #BFDBFE;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 900px) {
+    .series-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .series-container img {
+        height: 300px;
+    }
+
+    .series-container span {
+        width: 180px;
+    }
+}

@@ -1,0 +1,31 @@
+@if (series) {
+  <div class="series-container">
+    <div>
+      <img [src]="'https://image.tmdb.org/t/p/w500/' + series.poster_path" />
+    </div>
+
+    <div class="details">
+      <h1>{{ series.name }}</h1>
+
+<button
+  (click)="addToWishList(series)"
+  [disabled]="buttonDisabled"
+>
+  Add to my wishlist
+</button>
+
+
+
+      <p>
+        <span>Original name</span> {{ series.name }} <br />
+        <span>First air date</span>
+        {{ series.first_air_date | date:'fullDate' }} <br />
+      </p>
+
+      <p>
+        <span>Overview</span><br />
+        {{ series.overview }}
+      </p>
+    </div>
+  </div>
+}

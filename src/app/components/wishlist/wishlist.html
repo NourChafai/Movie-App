@@ -1,0 +1,37 @@
+<div class="wishlist-container">
+  <h1>❤️ My Wishlist</h1>
+
+  <div class="wishlist-grid" *ngIf="movieService.wishList$ | async as movies">
+
+    <div class="wishlist-card" *ngFor="let movie of movies">
+
+      
+      <img
+  *ngIf="movie.poster_path"
+  [src]="'https://image.tmdb.org/t/p/w500' + movie.poster_path"
+  (click)="openMovie(movie)"
+/>
+
+
+
+
+      <div class="card-info">
+        <h3>{{ movie.title || movie.name }}</h3>
+
+
+        <button
+  class="remove-btn"
+  (click)="$event.stopPropagation(); removeMovie(movie.id)">
+  ✖ Remove
+</button>
+
+      </div>
+      
+    </div>
+
+    <p class="empty" *ngIf="movies.length === 0">
+      Your wishlist is empty 💔
+    </p>
+
+  </div>
+</div>
