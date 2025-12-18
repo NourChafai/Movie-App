@@ -15,6 +15,7 @@ The app is powered by the **TMDB API** and built with a clean, responsive UI.
 - 💾 Wishlist persisted with `localStorage`
 - ⚡ Fast, responsive UI
 - 🖼️ Graceful handling of missing posters or titles
+- 🖼️ Clickable logo takes to home screen
 
 ---
 
